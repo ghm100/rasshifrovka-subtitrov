@@ -26,27 +26,27 @@
 
 ## Технические характеристики
 
-Платформа	                                   Android
+Платформа -	                                   Android
 
-Минимальная версия	                           Android 10 / API 29
+Минимальная версия -	                           Android 10 / API 29
  
- Архитектура APK	                           ARM64 / arm64-v8a
+ Архитектура APK -	                           ARM64 / arm64-v8a
 
-Рекомендуемое устройство	                   Redmi 13 и другие современные ARM64-смартфоны
+Рекомендуемое устройство -	                   Redmi 13 и другие современные ARM64-смартфоны
 
-Интерфейс	                                   React Native + Expo
+Интерфейс -	                                   React Native + Expo
 
-Expo SDK	                                   51
+Expo SDK -                                   51
 
-React Native	                               0.74.5
+React Native -	                               0.74.5
  
- JavaScript-движок	                           JavaScriptCore
+ JavaScript-движок -	                           JavaScriptCore
 
-Форматы экспорта	                           DOCX, PDF
+Форматы экспорта -	                           DOCX, PDF
 
-Размер APK	                                   около 80 МБ
+Размер APK -	                                   около 80 МБ
 
-Сервер приложения	                           не требуется
+Сервер приложения -	                           не требуется
 	
 
 
